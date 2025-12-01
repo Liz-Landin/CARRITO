@@ -1,0 +1,192 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>FAMILIAR</title>
+  <link rel="stylesheet" href="estilos1.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="pagina1.html">DEPORTIVOS</a></li>
+                <li><a href="pagina2.html">FAMILIAR</a></li>
+            </ul>
+        </nav>
+    </header>
+    <br><br>
+<center>
+<div class="flotante">
+    CATALOGO AUTOS FAMILIAR
+      </div>
+<div class="contenido">
+        <div class="galeria">
+  <div class="card">
+    <img src="Chevrolet Silverado 1500.avif" width="500px" height="800px">
+    <div class="card-content">
+      <div class="card-title">Chevrolet Silverado 1500</div>
+      <div class="card-description">
+      Precio: $1,300,000 MXN<br>
+Características:<br>
+V8 5.3L<br>
+Carga de hasta 900 kg<br>
+Tracción 4x4<br>
+Cabina amplia<br>
+Descripción: <br>
+La pick-up más confiable para cualquier terreno.<br>
+  </div>
+  </div>
+  </div>
+  <br>
+  <button class="boton" onclick="agregarAlCarrito('Chevrolet Silverado 1500')">Agregar al carrito</button>
+  <br>
+  <br>
+  <br>
+   <div class="card">
+    <img src="Chevrolet Tahoe.jpeg" width="500px" height="800px">
+    <div class="card-content">
+      <div class="card-title">Chevrolet Tahoe</div>
+      <div class="card-description">
+      Precio: $1,950,000 MXN<br>
+Características:<br>
+Motor V8<br>
+Capacidad 8 pasajeros<br>
+Pantallas traseras<br>
+Suspensión suave<br>
+Descripción:<br>
+Espacio y tecnología para familias grandes.<br>
+  </div>
+  </div>
+  </div>
+  <br>
+  <button class="boton" onclick="agregarAlCarrito('Chevrolet Tahoe')">Agregar al carrito</button>
+  <br>
+  <br>
+  <br>
+  <div class="card">
+    <img src="Chevrolet Onix Turbo.avif" width="500px" height="800px">
+    <div class="card-content">
+    <div class="card-title">Chevrolet Onix Turbo</div>
+    <div class="card-description">
+      Precio: $350,000 MXN<br>
+Características:<br>
+Motor Turbo 1.0<br>
+6 bolsas de aire<br>
+Alto rendimiento<br>
+Pantalla de infoentretenimiento<br>
+Descripción:<br>
+Económico, moderno y seguro.<br>
+    </div>
+    </div>
+  </div>
+  <br>
+<button class="boton" onclick="agregarAlCarrito('Chevrolet Onix Turbo')">Agregar al carrito</button>
+  <br>
+  <br>
+  <br>
+  <div class="card">
+    <img src="Chevrolet Tracker.jpg"  width="500px" height="800px">
+    <div class="card-content">
+      <div class="card-title">Chevrolet Tracker</div>
+      <div class="card-description">
+      Precio: $440,000 MXN<br>
+Características:<br>
+Motor Turbo 1.2<br>
+Cámara HD de reversa<br>
+Control crucero<br>
+Conectividad inalámbrica<br>
+Descripción: <br>
+Una SUV ligera perfecta para ciudad.<br>
+  </div>
+  </div>
+  </div>
+  <br>
+<button class="boton" onclick="agregarAlCarrito('Chevrolet Tracker')">Agregar al carrito</button>
+  <br>
+  <br>
+  <br>
+  <div class="card">
+    <img src="Chevrolet Equinox.avif"  width="500px" height="800px">
+    <div class="card-content">
+      <div class="card-title">Chevrolet Equinox</div>
+      <div class="card-description">
+    Precio: $635,000 MXN<br>
+Características:<br>
+Motor turbo eficiente<br>
+WiFi integrado<br>
+Asientos premium<br>
+Diseño moderno<br>
+Descripción:<br>
+Tecnología, comodidad y estilo.<br>
+  </div>
+  </div>
+  </div>
+  <br>
+  <button class="boton" onclick="agregarAlCarrito('Chevrolet Equinox')">Agregar al carrito</button>
+  <br>
+  <br>
+  <br>
+  <div class="card">
+    <img src="Chevrolet Suburban.avif"  width="500px" height="800px">
+    <div class="card-content">
+      <div class="card-title">Chevrolet Suburban</div>
+      <div class="card-description">
+      Precio: $2,250,000 MXN<br>
+Características: <br>
+V8 de alta capacidad<br>
+8 pasajeros<br>
+Interior de lujo<br>
+Gran espacio de carga<br>
+Descripción: <br>
+ La SUV más grande, elegante y poderosa de Chevrolet. <br>
+    </div>
+    </div>
+  </div>
+  <br>
+<button class="boton" onclick="agregarAlCarrito('Chevrolet Suburban')">Agregar al carrito</button>
+
+ <div class="carrito">
+    <h2>Carrito</h2>
+    <div class="contador">CARROS EN COMPRA:<span id="cantidad">0</span></div>
+    <ul id="listaCarrito"></ul>
+  </div>
+  <br>
+  <br>
+  <br>
+  </center>
+ <script>
+    let cantidad = 0;
+    const listaCarrito = document.getElementById("listaCarrito");
+    const cantidadSpan = document.getElementById("cantidad");
+
+    function agregarAlCarrito(producto) {
+      cantidad++;
+      cantidadSpan.textContent = cantidad;
+
+      const li = document.createElement("li");
+      li.textContent = producto;
+      listaCarrito.appendChild(li);
+    }
+  </script>
+
+  <footer>
+    <span id="contador"></span>
+  </footer>
+
+  <script>
+    
+    let visitas = localStorage.getItem("contadorVisitas");
+    if (!visitas) {
+      visitas = 1;
+    } else {
+      visitas = parseInt(visitas) + 1;
+    }
+    localStorage.setItem("contadorVisitas", visitas);
+
+    document.getElementById("contador").textContent =
+      "Número de visitas a esta página: " + visitas;
+  </script>
+
+</body>
+</html>

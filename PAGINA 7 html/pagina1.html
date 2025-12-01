@@ -1,0 +1,203 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>DEPORTIVO</title>
+  <link rel="stylesheet" href="estilos1.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="pagina1.html">DEPORTIVOS</a></li>
+                <li><a href="pagina2.html">FAMILIAR</a></li>
+            </ul>
+        </nav>
+    </header>
+    <br><br>
+<center>
+<div class="flotante">
+      CATALOGO AUTOS DEPORTIVOS
+        </div>
+<div class="contenido">
+        <div class="galeria">
+  <div class="card">
+    <img src="Chevrolet Camaro ZL1.jpg" width="500px" height="800px">
+    <div class="card-content">
+      <div class="card-title">Chevrolet Camaro ZL1</div>
+      <div class="card-description">
+        Precio: $1,850,000 MXN<br>
+Características:<br>
+Motor V8 6.2L <br>
+Supercargado<br>
+650 HP<br>
+0-100 km/h en 3.5 s<br>
+Transmisión automática<br>
+de 10 velocidades<br>
+Descripción:<br>
+El muscle car más <br>
+extremo de Chevrolet.<br>
+      </div>
+    </div>
+  </div>
+  <br>
+  <button class="boton" onclick="agregarAlCarrito('Chevrolet Camaro ZL1')">Agregar al carrito</button>
+  <br>
+  <br>
+  <br>
+   <div class="card">
+    <img src="Chevrolet Corvette Stingray.avif" width="500px" height="800px">
+    <div class="card-content">
+      <div class="card-title">Chevrolet Corvette Stingray</div>
+      <div class="card-description">
+      Precio: $2,400,000 MXN<br>
+Características:<br>
+Motor V8 6.2L<br>
+495 HP<br>
+Diseño de motor<br>
+central<br>
+Interior deportivo <br>
+premium<br>
+Descripción: <br>
+Un equilibrio perfecto<br>
+entre elegancia y potencia.<br>
+  </div>
+  </div>
+  </div>
+  <br>
+  <button class="boton" onclick="agregarAlCarrito('Chevrolet Corvette Stingray')">Agregar al carrito</button>
+  <br>
+  <br>
+  <br>
+  <div class="card">
+    <img src="Chevrolet Corvette Z06.avif" width="500px" height="800px">
+    <div class="card-content">
+      <div class="card-title">Chevrolet Corvette Z06</div>
+      <div class="card-description">
+      Precio: $3,300,000 MXN<br>
+Características:<br>
+670 HP<br>
+Aerodinámica de pista<br>
+Frenos Brembo de alto<br>
+desempeño<br>
+Escape de rendimiento<br>
+Descripción:<br>
+Un superauto diseñado<br>
+para dominar cualquier circuito.<br>
+    </div>
+    </div>
+  </div>
+  <br>
+<button class="boton" onclick="agregarAlCarrito('Chevrolet Corvette Z06')">Agregar al carrito</button>
+  <br>
+  <br>
+  <br>
+  <div class="card">
+    <img src="Chevrolet Camaro SS.jpg"  width="500px" height="800px">
+    <div class="card-content">
+      <div class="card-title">Chevrolet Camaro SS</div>
+      <div class="card-description">
+      Precio: $1,200,000 MXN<br>
+Características:<br>
+V8 455 HP<br>
+Escape dual deportivo<br>
+Pantalla táctil 8”<br>
+Modos de manejo<br>
+Descripción: <br>
+Potencia, estilo y tecnología<br>
+ en un solo auto.<br>
+      </div>
+    </div>
+  </div>
+  <br>
+<button class="boton" onclick="agregarAlCarrito('Chevrolet Camaro SS')">Agregar al carrito</button>
+  <br>
+  <br>
+  <br>
+  <div class="card">
+    <img src="Chevrolet Corvette Grand Sport (Clásico).jpg"  width="500px" height="800px">
+    <div class="card-content">
+      <div class="card-title">Chevrolet Corvette Grand Sport (Clásico)</div>
+      <div class="card-description">
+      Precio: $1,700,000 MXN<br>
+Características:<br>
+460 HP<br>
+Diseño retro icónico<br>
+Edición especial<br>
+Interior restaurado<br>
+Descripción:<br>
+Una pieza de colección<br>
+para verdaderos fanáticos.<br>
+    </div>
+    </div>
+  </div>
+  <br>
+  <button class="boton" onclick="agregarAlCarrito('Chevrolet Corvette Grand Sport')">Agregar al carrito</button>
+  <br>
+  <br>
+  <br>
+  <div class="card">
+    <img src="Chevrolet Camaro V6 RS.webp"  width="500px" height="800px">
+    <div class="card-content">
+      <div class="card-title">Chevrolet Camaro V6 RS</div>
+      <div class="card-description">
+       Precio: $1,700,000 MXN<br>
+Características:<br>
+460 HP<br>
+Diseño retro icónico<br>
+Edición especial<br>
+Interior restaurado<br>
+Descripción:<br>
+Una pieza de colección<br>
+para verdaderos fanáticos.<br>
+    </div>
+    </div>
+  </div>
+  <br>
+<button class="boton" onclick="agregarAlCarrito('Chevrolet Camaro V6 RS')">Agregar al carrito</button>
+
+ <div class="carrito">
+    <h2>Carrito</h2>
+    <div class="contador">Productos en el carrito: <span id="cantidad">0</span></div>
+    <ul id="listaCarrito"></ul>
+  </div>
+  <br>
+  <br>
+  <br>
+  </center>
+ <script>
+    let cantidad = 0;
+    const listaCarrito = document.getElementById("listaCarrito");
+    const cantidadSpan = document.getElementById("cantidad");
+
+    function agregarAlCarrito(producto) {
+      cantidad++;
+      cantidadSpan.textContent = cantidad;
+
+      const li = document.createElement("li");
+      li.textContent = producto;
+      listaCarrito.appendChild(li);
+    }
+  </script>
+
+  <footer>
+    <span id="contador"></span>
+  </footer>
+
+  <script>
+    
+    let visitas = localStorage.getItem("contadorVisitas");
+    if (!visitas) {
+      visitas = 1;
+    } else {
+      visitas = parseInt(visitas) + 1;
+    }
+    localStorage.setItem("contadorVisitas", visitas);
+
+    document.getElementById("contador").textContent =
+      "Número de visitas a esta página: " + visitas;
+  </script>
+
+</body>
+</html>

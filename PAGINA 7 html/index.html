@@ -1,0 +1,52 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>INICIO</title>
+  <link rel="stylesheet" href="estilos1.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="pagina1.html">DEPORTIVOS</a></li>
+                <li><a href="pagina2.html">FAMILIAR</a></li>
+            </ul>
+        </nav>
+    </header>
+    <br><br>
+
+    <center>
+    <div class="contenido">
+      <div class="flotante">
+      Bienvenidos a Chevrolet Sport
+        </div>
+      <p><h3>Encuentra la línea más poderosa, agresiva y creada para la velocidad.</h3></p>
+      <br>
+      <br>
+         <img src="portada.jpeg"  width="500px" height="250px">
+    </div>
+    </center>
+
+
+  <footer>
+    <span id="contador"></span>
+  </footer>
+
+  <script>
+    
+    let visitas = localStorage.getItem("contadorVisitas");
+    if (!visitas) {
+      visitas = 1;
+    } else {
+      visitas = parseInt(visitas) + 1;
+    }
+    localStorage.setItem("contadorVisitas", visitas);
+
+    document.getElementById("contador").textContent =
+      "Número de visitas a esta página: " + visitas;
+  </script>
+
+</body>
+</html>
